@@ -1,0 +1,187 @@
+{
+  "XQZMHA2SSMSK": {
+    "created": "2025-08-25T18:00:05.436602",
+    "expires": "2027-12-24T18:00:05.436645",
+    "max_amount": 10000000,
+    "used_amount": 9008250,
+    "used_by": 2080588763,
+    "active": true,
+    "created_by": "admin",
+    "use_count": 1225,
+    "last_used": "2026-02-18T16:15:04.527138"
+  },
+  "N7CX8Q6PS6JX": {
+    "created": "2025-11-20T14:02:55.905856",
+    "expires": "2027-12-20T14:02:55.905888",
+    "max_amount": 1000000,
+    "used_amount": 832750,
+    "used_by": 6885203692,
+    "active": true,
+    "created_by": "admin",
+    "use_count": 584,
+    "last_used": "2026-02-18T17:35:25.187257"
+  },
+  "H33K7ZEMJ2M8": {
+    "created": "2025-11-21T19:01:50.930889",
+    "expires": "2027-12-21T19:01:50.930907",
+    "max_amount": 1000000,
+    "used_amount": 418000,
+    "used_by": 8381160556,
+    "active": true,
+    "created_by": "admin",
+    "use_count": 244,
+    "last_used": "2026-02-17T22:41:44.674793"
+  },
+  "H6IG1PUU4O5C": {
+    "created": "2025-12-03T01:23:06.907127",
+    "expires": "2027-12-03T01:23:06.907181",
+    "max_amount": 4500000,
+    "used_amount": 3040000,
+    "used_by": 8393934698,
+    "active": true,
+    "created_by": "admin",
+    "use_count": 90,
+    "last_used": "2026-02-15T21:20:30.641250"
+  },
+  "COPNZ9RVJOZF": {
+    "created": "2025-12-03T14:25:36.670607",
+    "expires": "2027-12-03T14:25:36.670670",
+    "max_amount": 1000000,
+    "used_amount": 281000,
+    "used_by": 8096427229,
+    "active": true,
+    "created_by": "admin",
+    "use_count": 13
+  },
+  "DX7WW4F156GZ": {
+    "created": "2025-12-09T13:58:38.431319",
+    "expires": "2027-01-08T13:58:38.431401",
+    "max_amount": 1000000,
+    "used_amount": 184000,
+    "used_by": 1575505459,
+    "active": true,
+    "created_by": "admin",
+    "use_count": 7
+  },
+  "XKV1V9GR4S3M": {
+    "created": "2025-12-10T14:54:06.023705",
+    "expires": "2027-01-09T14:54:06.023759",
+    "max_amount": 1000000,
+    "used_amount": 276250,
+    "used_by": 8399070490,
+    "active": true,
+    "created_by": "admin",
+    "use_count": 105,
+    "last_used": "2026-02-18T17:44:05.262017"
+  },
+  "FM60TCY3VWKM": {
+    "created": "2025-12-17T21:53:57.332594",
+    "expires": "2027-12-17T21:53:57.332646",
+    "max_amount": 1000000,
+    "used_amount": -136000,
+    "used_by": 8552788575,
+    "active": true,
+    "created_by": "admin",
+    "use_count": 57,
+    "last_used": "2026-02-16T22:56:49.852493"
+  },
+  "0YHQGWEL5AWJ": {
+    "created": "2025-12-17T22:57:36.681358",
+    "expires": "2027-01-16T22:57:36.681376",
+    "max_amount": 300000,
+    "used_amount": 69000,
+    "used_by": 8226694080,
+    "active": true,
+    "created_by": "admin",
+    "use_count": 46,
+    "last_used": "2026-02-17T19:09:34.156494"
+  },
+  "X4IK42OMHQ72": {
+    "created": "2025-12-24T19:46:09.648103",
+    "expires": "2027-01-23T19:46:09.648127",
+    "max_amount": 500000,
+    "used_amount": 422750,
+    "used_by": 8491445267,
+    "active": true,
+    "created_by": "admin",
+    "use_count": 27,
+    "last_used": "2026-02-07T19:38:00.874419"
+  },
+  "T5LEJKP2M3NE": {
+    "created": "2025-12-26T00:31:35.103128",
+    "expires": "2027-01-25T00:31:35.103144",
+    "max_amount": 1000000,
+    "used_amount": -144250,
+    "used_by": 8482093423,
+    "active": true,
+    "created_by": "admin",
+    "use_count": 37,
+    "last_used": "2026-02-17T17:58:46.790632"
+  },
+  "EJHHAJ4MIYJE": {
+    "created": "2025-12-30T14:46:02.024056",
+    "expires": "2027-01-29T14:46:02.024079",
+    "max_amount": 1000000,
+    "used_amount": 600250,
+    "used_by": 7256464433,
+    "active": true,
+    "created_by": "admin",
+    "use_count": 182,
+    "last_used": "2026-02-18T17:09:17.697790"
+  },
+  "PDTZ9UQFQANU": {
+    "created": "2026-01-05T21:59:53.689940",
+    "expires": "2027-02-04T21:59:53.689951",
+    "max_amount": 1000000,
+    "used_amount": 283750,
+    "used_by": 8474971223,
+    "active": true,
+    "created_by": "admin",
+    "use_count": 44,
+    "last_used": "2026-02-16T23:04:01.770763"
+  },
+  "F3IJ5ZQ4UZBZ": {
+    "created": "2026-01-29T20:25:51.726708",
+    "expires": "2027-01-29T20:25:51.726728",
+    "max_amount": 200000,
+    "used_amount": 88000,
+    "used_by": 735371972,
+    "active": true,
+    "created_by": "admin",
+    "use_count": 4,
+    "last_used": "2026-02-14T03:55:33.634471"
+  },
+  "TG-H6WM-0FP5-JM1U-9VI3": {
+    "created": "2026-02-03T14:15:42.307138",
+    "expires": "2027-02-03T14:15:42.307138",
+    "max_amount": 1000000,
+    "used_amount": 386500,
+    "used_by": 6238990797,
+    "active": true,
+    "created_by": "admin",
+    "use_count": 13,
+    "last_used": "2026-02-17T12:11:04.592412"
+  },
+  "NFFJCQJSWLXN": {
+    "created": "2026-02-03T15:09:09.112256",
+    "expires": "2027-02-03T15:09:09.112277",
+    "max_amount": 500000,
+    "used_amount": 76500,
+    "used_by": 8554788122,
+    "active": true,
+    "created_by": "admin",
+    "use_count": 10,
+    "last_used": "2026-02-12T20:58:09.878702"
+  },
+  "TG-UWTV-TI9F-4Z2J-HOMP": {
+    "created": "2026-02-03T20:58:07.879722",
+    "expires": "2027-02-03T20:58:07.879722",
+    "max_amount": 100000,
+    "used_amount": 0,
+    "used_by": 7980084267,
+    "active": true,
+    "created_by": "admin",
+    "use_count": 0,
+    "last_used": null
+  }
+}

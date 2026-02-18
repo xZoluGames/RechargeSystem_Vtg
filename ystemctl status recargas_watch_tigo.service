@@ -1,0 +1,11 @@
+[0;1;32m●[0m recargas_bot_tigo.service - Telegram Bot Recargas Tigo
+     Loaded: loaded (/etc/systemd/system/recargas_bot_tigo.service; enabled; vendor preset: enabled)
+     Active: [0;1;32mactive (running)[0m since Sat 2025-09-13 01:59:15 UTC; 7s ago
+   Main PID: 572881 (python)
+      Tasks: 1 (limit: 4558)
+     Memory: 32.2M
+        CPU: 671ms
+     CGroup: /system.slice/recargas_bot_tigo.service
+             └─572881 /home/administrator/recargas_bot_tigo/venv/bin/python /home/administrator/recargas_bot_tigo/telegram_bot_tigo.py
+
+Sep 13 01:59:15 ZGSystem systemd[1]: Started Telegram Bot Recargas Tigo.

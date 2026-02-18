@@ -1,0 +1,18 @@
+○ recargas_watch_tigo.service - Watcher para Bot Tigo
+     Loaded: loaded (]8;;file://ubuntu24/etc/systemd/system/recargas_watch_tigo.service/etc/systemd/system/recargas_watch_tigo.service]8;;; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: inactive (dead) since Fri 2025-12-19 18:10:49 UTC; 4s ago
+   Duration: 1min 10.835s
+    Process: 467189 ExecStart=/bin/bash /home/administrator/recargas_bot_tigo/watch_and_restart.sh (code=killed, signal=TERM)
+   Main PID: 467189 (code=killed, signal=TERM)
+        CPU: 519ms
+
+Dec 19 18:10:22 ubuntu24 sudo[467304]: [0;1;39m[0;1;31m[0;1;39madministrator : PWD=/home/administrator/recargas_bot_tigo ; USER=root ; COMMAND=/bin/systemctl restart recargas_bot_tigo.service[0m
+Dec 19 18:10:22 ubuntu24 sudo[467304]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Dec 19 18:10:22 ubuntu24 sudo[467304]: pam_unix(sudo:session): session closed for user root
+Dec 19 18:10:29 ubuntu24 bash[467309]: /home/administrator/recargas_bot_tigo/ MODIFY sms_log.txt
+Dec 19 18:10:29 ubuntu24 sudo[467311]: [0;1;39m[0;1;31m[0;1;39madministrator : PWD=/home/administrator/recargas_bot_tigo ; USER=root ; COMMAND=/bin/systemctl restart recargas_bot_tigo.service[0m
+Dec 19 18:10:29 ubuntu24 sudo[467311]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Dec 19 18:10:29 ubuntu24 sudo[467311]: pam_unix(sudo:session): session closed for user root
+Dec 19 18:10:49 ubuntu24 systemd[1]: Stopping recargas_watch_tigo.service - Watcher para Bot Tigo...
+Dec 19 18:10:49 ubuntu24 systemd[1]: recargas_watch_tigo.service: Deactivated successfully.
+Dec 19 18:10:49 ubuntu24 systemd[1]: Stopped recargas_watch_tigo.service - Watcher para Bot Tigo.
